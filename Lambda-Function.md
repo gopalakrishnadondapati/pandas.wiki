@@ -20,6 +20,12 @@ Here
 ***
 
 
+`f = lambda x, y : x + y`
+
+`f(1,1)`
+
+`2`
+
 [Example](https://community.modeanalytics.com/python/tutorial/pandas-groupby-and-python-lambda-functions/)
 
 
